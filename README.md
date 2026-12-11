@@ -15,7 +15,7 @@ A chess game with AI opponent built with Next.js frontend and FastAPI backend.
 
 ### Prerequisites
 
-- Node.js 20.9+
+- Node.js 26+
 - Bun 1.4.5+
 - Python 3.13+
 - uv (Python package manager)
