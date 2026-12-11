@@ -110,4 +110,5 @@ chess-bot/
 - `bun run backend:dev`: Start backend development server
 - `bun run dev:full`: Start both frontend and backend
 - `bun run build`: Build for production
-- `bun run lint`: Run ESLint
+- `bun run lint`: Lint and format-check with Biome
+- `bun run lint:fix`: Apply Biome's safe fixes and formatting

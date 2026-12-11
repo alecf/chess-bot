@@ -7,7 +7,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint .",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
     "dev:full": "./start-dev.sh",
     "backend": "cd backend && uv run python main.py",
     "backend:dev": "cd backend && uv run uvicorn main:app --reload --host 0.0.0.0 --port 8000"
@@ -21,12 +22,11 @@
     "react-dom": "19.1.0"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.10",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

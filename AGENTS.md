@@ -13,6 +13,12 @@ this repository. `CLAUDE.md` only imports it.
 The frontend uses Bun. Install with `bun install` and run scripts with
 `bun run <script>`; commit `bun.lock`.
 
+## Linting and formatting
+
+Biome is the only linter and formatter for the frontend (`biome.json`).
+`bun run lint` runs `biome check`; `bun run lint:fix` applies safe fixes.
+Ruff lints and formats the Python backend.
+
 ## Checks
 
 Run these before committing and fix anything they report:
