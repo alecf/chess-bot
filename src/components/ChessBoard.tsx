@@ -1,9 +1,9 @@
 "use client";
 
-import { isInitialPosition } from "@/utils/boardState";
 import { Chess, Square } from "chess.js";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { isInitialPosition } from "@/utils/boardState";
 import ChessSquare from "./ChessSquare";
 
 interface ChessBoardProps {

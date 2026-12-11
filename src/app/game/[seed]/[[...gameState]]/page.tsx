@@ -1,15 +1,15 @@
 "use client";
 
+import { useParams, useRouter, useSearchParams } from "next/navigation";
+import { useState } from "react";
 import ChessBoard from "@/components/ChessBoard";
 import ColorSelection from "@/components/ColorSelection";
 import {
+  type BoardState,
   getInitialBoardState,
   parseBoardState,
   serializeBoardState,
-  type BoardState,
 } from "@/utils/boardState";
-import { useParams, useRouter, useSearchParams } from "next/navigation";
-import { useState } from "react";
 
 export default function GamePage() {
   const params = useParams();
