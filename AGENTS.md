@@ -8,11 +8,16 @@ this repository. `CLAUDE.md` only imports it.
 - `src/` – Next.js frontend (TypeScript, React, Tailwind CSS).
 - `backend/` – FastAPI backend (Python, managed with `uv`).
 
+## Package manager
+
+The frontend uses Bun. Install with `bun install` and run scripts with
+`bun run <script>`; commit `bun.lock`.
+
 ## Checks
 
 Run these before committing and fix anything they report:
 
-- Frontend: `npm run lint`, `npx tsc --noEmit`, `npm run build`
+- Frontend: `bun run lint`, `bunx tsc --noEmit`, `bun run build`
 - Backend (from `backend/`): `uv run pytest -v`, `uv run ruff check .`,
   `uv run ruff format --check .`
 

@@ -16,6 +16,7 @@ A chess game with AI opponent built with Next.js frontend and FastAPI backend.
 ### Prerequisites
 
 - Node.js 20.9+
+- Bun 1.4.5+
 - Python 3.13+
 - uv (Python package manager)
 
@@ -31,7 +32,7 @@ cd chess-bot
 2. Install frontend dependencies:
 
 ```bash
-npm install
+bun install
 ```
 
 3. Install backend dependencies:
@@ -47,13 +48,13 @@ cd ..
 1. Start the backend server:
 
 ```bash
-npm run backend:dev
+bun run backend:dev
 ```
 
 2. In a new terminal, start the frontend:
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 3. Open your browser and navigate to `http://localhost:3000`
@@ -105,8 +106,8 @@ chess-bot/
 
 ## Development
 
-- `npm run dev`: Start frontend development server
-- `npm run backend:dev`: Start backend development server
-- `npm run dev:full`: Start both frontend and backend
-- `npm run build`: Build for production
-- `npm run lint`: Run ESLint
+- `bun run dev`: Start frontend development server
+- `bun run backend:dev`: Start backend development server
+- `bun run dev:full`: Start both frontend and backend
+- `bun run build`: Build for production
+- `bun run lint`: Run ESLint

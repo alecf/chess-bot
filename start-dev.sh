@@ -13,7 +13,7 @@ cd ..
 
 # Start frontend in background
 echo "Starting Next.js frontend server..."
-npm run dev &
+bun run dev &
 FRONTEND_PID=$!
 
 echo "Backend server started with PID: $BACKEND_PID"
